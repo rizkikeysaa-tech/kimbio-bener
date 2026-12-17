@@ -1,7 +1,5 @@
 import streamlit as st
 import pandas as pd
-from data import BAB, EXP, BAHAN, KUIS, TEORI_BAB
-
 st.set_page_config(page_title="ChemBio Guide", page_icon="🧪", layout="wide")
 
 st.markdown("""
